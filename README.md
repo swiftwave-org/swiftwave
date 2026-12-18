@@ -15,9 +15,9 @@ If you like to know why Swiftwave created and what is special in it, check this 
 Checkout [this guide](https://swiftwave.org/docs/installation) to install swiftwave on your server and deploy your applications.
 
 ### Community
-We would love to hear from you and brainstorm on ideas! Join our slack channel.
+We would love to hear from you and brainstorm on ideas! Join our Discord server.
 
-[![Slack](https://img.shields.io/badge/chat-on_slack-purple.svg?style=for-the-badge&logo=slack)](https://slack.swiftwave.org/)
+[![Discord](https://img.shields.io/badge/chat-on_discord-5865F2.svg?style=for-the-badge&logo=discord)](https://discord.com/invite/Grv4EctUHA)
 
 ### Support
 - Use Swiftwave to deploy and manage your projects.
